@@ -11,23 +11,11 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": ""
-        },
         "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
           "status": "na",
           "summary": ""
         },
@@ -43,7 +31,7 @@
           "status": "na",
           "summary": ""
         },
-        "upstream_sync": {
+        "dep_sync": {
           "status": "ok",
           "summary": ""
         },
@@ -54,9 +42,41 @@
         "konflux": {
           "status": "na",
           "summary": ""
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "ok",
+          "summary": ""
         }
       },
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "openshift/restic",
@@ -65,10 +85,6 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "productized": {
-          "status": "skip",
-          "summary": ""
-        },
         "open_pr": {
           "status": "skip",
           "summary": ""
@@ -81,11 +97,11 @@
           "status": "skip",
           "summary": ""
         },
-        "upstream_sync": {
+        "ci_config": {
           "status": "skip",
           "summary": ""
         },
-        "dep_sync": {
+        "upstream_sync": {
           "status": "skip",
           "summary": ""
         },
@@ -97,24 +113,48 @@
           "status": "skip",
           "summary": ""
         },
-        "art_config": {
-          "status": "skip",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "skip",
           "summary": ""
         },
-        "ci_config": {
+        "dep_sync": {
           "status": "skip",
           "summary": ""
         },
         "gomod_drift": {
           "status": "skip",
           "summary": ""
+        },
+        "art_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "productized": {
+          "status": "skip",
+          "summary": ""
         }
       },
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "openshift/velero",
@@ -123,31 +163,15 @@
       "skip": false,
       "upstream": "velero-io/velero @ v1.16.2",
       "checks": {
-        "config": {
+        "art_config": {
           "status": "ok",
-          "summary": ""
+          "summary": "konflux.Dockerfile"
         },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
         "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "ok",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_sync": {
           "status": "ok",
           "summary": ""
         },
@@ -155,21 +179,37 @@
           "status": "ok",
           "summary": "2/2"
         },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "upstream_sync": {
+          "status": "ok",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "ok",
+          "summary": ""
+        },
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "39m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
+          "summary": "1m ago"
         }
       },
       "dep_syncs": [
@@ -190,7 +230,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "migtools/kubevirt-velero-plugin",
@@ -199,6 +259,18 @@
       "skip": false,
       "upstream": "kubevirt/kubevirt-velero-plugin @ release-v0.8",
       "checks": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
@@ -215,21 +287,17 @@
           "status": "ok",
           "summary": "1/1"
         },
-        "gomod_drift": {
+        "upstream_image": {
           "status": "ok",
-          "summary": ""
+          "summary": "1m ago"
         },
-        "rebasebot": {
+        "gomod_drift": {
           "status": "ok",
           "summary": ""
         },
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "39m ago"
         },
         "art_config": {
           "status": "ok",
@@ -238,14 +306,6 @@
         "productized": {
           "status": "ok",
           "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
         }
       },
       "dep_syncs": [
@@ -258,7 +318,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "openshift/hypershift-oadp-plugin",
@@ -267,31 +347,7 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
         "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "rebasebot": {
           "status": "ok",
           "summary": ""
         },
@@ -307,13 +363,37 @@
           "status": "na",
           "summary": ""
         },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
         },
-        "upstream_image": {
+        "art_config": {
           "status": "ok",
-          "summary": "39m ago"
+          "summary": "konflux.Dockerfile"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -326,7 +406,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "openshift/oadp-operator",
@@ -335,17 +435,13 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
         "rebasebot": {
           "status": "ok",
           "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
         },
         "go_version": {
           "status": "ok",
@@ -355,21 +451,17 @@
           "status": "ok",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.26"
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "39m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "summary": "1m ago"
         },
         "productized": {
           "status": "ok",
@@ -379,9 +471,17 @@
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
+        "upstream_sync": {
+          "status": "na",
           "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
         }
       },
       "dep_syncs": [
@@ -394,7 +494,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "openshift/velero-plugin-for-aws",
@@ -403,30 +523,6 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-aws @ v1.12.2",
       "checks": {
-        "gomod_drift": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "39m ago"
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
         "productized": {
           "status": "ok",
           "summary": "1/1"
@@ -435,7 +531,7 @@
           "status": "na",
           "summary": ""
         },
-        "rebasebot": {
+        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -450,6 +546,30 @@
         "dep_sync": {
           "status": "ok",
           "summary": "1/1"
+        },
+        "gomod_drift": {
+          "status": "ok",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.26"
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
         }
       },
       "dep_syncs": [
@@ -462,7 +582,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "openshift/velero-plugin-for-legacy-aws",
@@ -475,34 +615,6 @@
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "39m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
@@ -511,9 +623,37 @@
           "status": "ok",
           "summary": ""
         },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
         },
         "productized": {
           "status": "ok",
@@ -530,7 +670,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "openshift/velero-plugin-for-microsoft-azure",
@@ -539,29 +699,21 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-microsoft-azure @ v1.12.2",
       "checks": {
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
         "open_pr": {
           "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
           "summary": ""
         },
         "rebasebot": {
           "status": "ok",
           "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "gomod_drift": {
-          "status": "ok",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
         },
         "go_version": {
           "status": "ok",
@@ -575,17 +727,25 @@
           "status": "ok",
           "summary": ""
         },
-        "upstream_image": {
+        "dep_sync": {
           "status": "ok",
-          "summary": "40m ago"
+          "summary": "1/1"
         },
-        "art_config": {
+        "gomod_drift": {
           "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "summary": ""
         },
         "productized": {
           "status": "ok",
           "summary": "1/1"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.26"
         }
       },
       "dep_syncs": [
@@ -598,7 +758,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "openshift/velero-plugin-for-gcp",
@@ -607,39 +787,7 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-gcp @ v1.12.2",
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "39m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "ok",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
         "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
           "status": "ok",
           "summary": ""
         },
@@ -654,6 +802,38 @@
         "dep_sync": {
           "status": "ok",
           "summary": "1/1"
+        },
+        "gomod_drift": {
+          "status": "ok",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.26"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
         }
       },
       "dep_syncs": [
@@ -666,7 +846,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "migtools/oadp-non-admin",
@@ -675,34 +875,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
         "dep_sync": {
           "status": "ok",
           "summary": "2/2"
@@ -715,42 +887,14 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
         },
-        "upstream_image": {
+        "productized": {
           "status": "ok",
-          "summary": "40m ago"
+          "summary": "1/1"
         },
-        "art_config": {
+        "config": {
           "status": "ok",
-          "summary": "konflux.Dockerfile"
-        }
-      },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/oadp-operator",
-          "org": "openshift",
-          "repo": "oadp-operator",
-          "have": "d9e7032cdcf1",
-          "head": "d9e7032cdcf185dfdd12f576be62c525e38aa714",
-          "in_sync": true
+          "summary": ""
         },
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "837d33b38add",
-          "head": "837d33b38add7c0e06a48ef86ea2afb53d2895cb",
-          "in_sync": true
-        }
-      ],
-      "cves": null
-    },
-    {
-      "repo": "openshift/openshift-velero-plugin",
-      "branch": "oadp-1.5",
-      "wave": 4,
-      "skip": false,
-      "upstream": "",
-      "checks": {
         "rebasebot": {
           "status": "ok",
           "summary": ""
@@ -759,45 +903,25 @@
           "status": "ok",
           "summary": "1.26.0"
         },
-        "dep_sync": {
+        "ci_config": {
           "status": "ok",
-          "summary": "2/2"
+          "summary": ""
         },
-        "konflux": {
+        "upstream_image": {
           "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
+          "summary": "1m ago"
         },
-        "productized": {
+        "art_config": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": "konflux.Dockerfile"
         },
         "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
         "upstream_sync": {
           "status": "na",
           "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
         }
       },
       "dep_syncs": [
@@ -821,7 +945,103 @@
       "cves": {
         "critical": 0,
         "high": 2,
-        "fixable": 0,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
+    },
+    {
+      "repo": "openshift/openshift-velero-plugin",
+      "branch": "oadp-1.5",
+      "wave": 4,
+      "skip": false,
+      "upstream": "",
+      "checks": {
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "2/2"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        }
+      },
+      "dep_syncs": [
+        {
+          "module": "github.com/openshift/oadp-operator",
+          "org": "openshift",
+          "repo": "oadp-operator",
+          "have": "d9e7032cdcf1",
+          "head": "d9e7032cdcf185dfdd12f576be62c525e38aa714",
+          "in_sync": true
+        },
+        {
+          "module": "github.com/openshift/velero",
+          "org": "openshift",
+          "repo": "velero",
+          "have": "837d33b38add",
+          "head": "837d33b38add7c0e06a48ef86ea2afb53d2895cb",
+          "in_sync": true
+        }
+      ],
+      "cves": {
+        "critical": 0,
+        "high": 4,
+        "fixable": 2,
         "findings": [
           {
             "id": "CVE-2026-41567",
@@ -836,6 +1056,20 @@
             "package": "github.com/docker/docker",
             "installed_version": "v27.1.1+incompatible",
             "fixed_version": ""
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
           }
         ]
       }
@@ -847,10 +1081,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
@@ -867,13 +1097,29 @@
           "status": "ok",
           "summary": "6/6"
         },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.26"
         },
         "art_config": {
           "status": "ok",
           "summary": "konflux.Dockerfile"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
         },
         "productized": {
           "status": "ok",
@@ -882,18 +1128,6 @@
         "open_pr": {
           "status": "na",
           "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "39m ago"
         }
       },
       "dep_syncs": [
@@ -946,7 +1180,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     },
     {
       "repo": "migtools/oadp-cli",
@@ -955,38 +1209,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "dep_sync": {
-          "status": "ok",
-          "summary": "4/4"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "39m ago"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
         "art_config": {
           "status": "ok",
           "summary": "konflux.Dockerfile"
@@ -1002,6 +1224,38 @@
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "4/4"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.26"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
         }
       },
       "dep_syncs": [
@@ -1038,7 +1292,27 @@
           "in_sync": true
         }
       ],
-      "cves": null
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      }
     }
   ],
   "cve_prs": []
